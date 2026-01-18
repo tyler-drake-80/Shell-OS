@@ -96,3 +96,6 @@ This will run the program ...
 
 ## Considerations
 [Description]
+=======
+# Shell-OS
+A comprehensive shell interface that enhances process control, user interaction, and error handling mechanisms.
